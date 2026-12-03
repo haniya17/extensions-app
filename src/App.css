@@ -1,5 +1,11 @@
 /* Your styles go here */
 
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
 .card {
     display:flex;
     gap: .5rem;
@@ -7,4 +13,11 @@
     width: 400px;
     border-radius: 25px;
     padding: 10px;
+}
+
+.status {
+    background-color: red;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 5px;
 }

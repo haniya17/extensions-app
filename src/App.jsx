@@ -8,14 +8,24 @@ function App() {
     <>
       <h1>Extensions Manager</h1>
 
-      <div className="card">
-        <img src={data[0].logo} alt={data[0].description} />
-        <div className="info">
-          <h2>{data[0].name}</h2>
-          <p>{data[0].description}</p>
-          <p>{`${data[0].name} is ${status}`}</p>
+      <div className="wrapper">
+      {data.map(
+        (item) => 
+          <div className="card">
+            <img src={item.logo} alt={item.description} />
+            <div className="info">
+              <h2>{item.name}</h2>
+              <p>{item.description}</p>
+              {/* without the bonus for V1 CP2 */}
+              {/* <p>{`${item.name} is ${item.isActive ? "active" : "inactive"}`}</p> */}
+              {/* with the bonus for V1 CP2 */}
+              {item.isActive && <p className="status">Active</p>}
+            </div>
           </div>
-      </div>
+        
+      )
+        };
+        </div>
       </>
   )
 }
