@@ -1,1 +1,10 @@
 /* Your styles go here */
+
+.card {
+    display:flex;
+    gap: .5rem;
+    background-color: grey;
+    width: 400px;
+    border-radius: 25px;
+    padding: 10px;
+}
