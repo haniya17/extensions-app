@@ -10,9 +10,13 @@
     display:flex;
     gap: .5rem;
     background-color: grey;
-    width: 400px;
+    width: 300px;
     border-radius: 25px;
     padding: 10px;
+}
+
+img {
+    width: 70px;
 }
 
 .status {
